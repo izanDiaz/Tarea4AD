@@ -1,6 +1,10 @@
 package tarea4;
 import java.io.Serializable;
-
+/**
+ * Clase que representa a un alumno con sus datos personales y académicos.
+ * 
+ * @author [Tu Nombre]
+ */
 public class Alumno implements Serializable{
 	private static final long serialVersionUID = 1L;
 	
@@ -12,6 +16,9 @@ public class Alumno implements Serializable{
     private String ciclo;
     private String curso;
     private String grupo;
+    /**
+     * Constructor para crear un objeto Alumno.
+     */
     public Alumno(int nia, String nombre, String apellidos, char genero, String fechaNacimiento, String ciclo, String curso, String grupo) {
     	this.nia=nia;
         this.nombre=nombre;
@@ -22,6 +29,9 @@ public class Alumno implements Serializable{
         this.curso=curso;
         this.grupo=grupo;
     }
+    /**
+     * Devuelve una representación en String de los datos del alumno.
+     */
     @Override
     public String toString() {
         return "Alumno{NIA="+nia+", Nombre="+nombre+", Apellidos="+apellidos+", Género="+genero+", FechaNacimiento="+fechaNacimiento+", Ciclo="+ciclo+", Curso="+curso+", Grupo="+grupo+"}";

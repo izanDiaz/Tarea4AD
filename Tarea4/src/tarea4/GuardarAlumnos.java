@@ -3,7 +3,11 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.ObjectOutputStream;
 import java.util.Scanner;
-
+/**
+ * Clase para guardar datos de alumnos en un fichero binario.
+ * 
+ * @author [Tu Nombre]
+ */
 public class GuardarAlumnos {
 	public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
@@ -15,7 +19,9 @@ public class GuardarAlumnos {
 
             FileOutputStream ficheroEntrada=new FileOutputStream(fichero);
             ObjectOutputStream dataOS=new ObjectOutputStream(ficheroEntrada);
-
+            /**
+        	 * Método principal que guarda 5 alumnos en un fichero.
+        	 */
             for (int i = 0; i < 5; i++) {
                 System.out.println("Introduce los datos del alumno "+(i+1)+":");
 
